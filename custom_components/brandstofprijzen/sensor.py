@@ -154,7 +154,7 @@ class BrandstofprijzenData(object):
             r = requests.get(self._sensor, headers=headers, timeout=10)
             soup = BeautifulSoup(r.text, "html.parser")
 
-            price_elements = soup.select('span._root_170bn_1')
+            price_elements = soup.select("span._root_170bn_1")
 
             data = []
             for idx, el in enumerate(price_elements):
