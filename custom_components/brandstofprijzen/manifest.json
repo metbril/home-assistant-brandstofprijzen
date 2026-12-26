@@ -1,9 +1,13 @@
 {
   "domain": "brandstofprijzen",
   "name": "Brandstofprijzen",
+  "categories": [
+    "vehicles_transport"
+  ],
   "codeowners": [
     "@metbril"
   ],
+  "connectivity": ["cloud"],
   "dependencies": [],
   "documentation": "https://github.com/metbril/home-assistant-brandstofprijzen",
   "iot_class": "cloud_polling",
